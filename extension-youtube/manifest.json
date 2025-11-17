@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "TubeTap",
+  "description": "Launch YouTube in a fresh tab instantly by clicking the toolbar icon.",
+  "version": "1.0.0",
+  "icons": {
+    "16": "icons/tubetap-16.png",
+    "48": "icons/tubetap-48.png",
+    "128": "icons/tubetap-128.png"
+  },
+  "action": {
+    "default_title": "Open YouTube",
+    "default_icon": {
+      "16": "icons/tubetap-16.png",
+      "48": "icons/tubetap-48.png",
+      "128": "icons/tubetap-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
